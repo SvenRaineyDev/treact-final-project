@@ -1404,6 +1404,13 @@ MOBILE RESPONSIVENESS ↓
   .plan__button {
     max-width: none;
   }
+
+  .testimonials__description {
+    width: calc(60%);
+  }
+  .testimonials__img {
+    width: calc(40%);
+  }
 }
 
 /* 
@@ -1411,8 +1418,6 @@ MOBILE RESPONSIVENESS ↓
 TABLET LARGE↓
 
 */
-
-
 
 @media (max-width: 1024px) {
   .btn__menu {
@@ -1422,38 +1427,106 @@ TABLET LARGE↓
     display: none;
   }
 
+  h1 {
+    font-size: 30px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
   header .row {
     flex-direction: column;
     align-items: center;
   }
 
-.header__description {
-  width: 100%;
-  max-width: 600px;
-  text-align: center;
-}
+  .header__description {
+    width: 100%;
+    max-width: 512px;
+    text-align: center;
+  }
 
-.section__title {
-    font-size: 42px;
-}
-.section__para {
-    font-size: 16px;
-}
-.header__email {
-  margin-inline: auto;
-}
-.header__customers {
+  .header__description--para {
+    margin: 20px 0px;
+  }
+
+  .header__customers--title {
+    margin-top: 48px;
+  }
+
+  .header__img {
+    max-width: 512px;
+  }
+
+  .header__email {
+    margin-inline: auto;
+  }
+
+  .header__customers {
     padding-right: 0;
     padding-bottom: 40px;
-}
+  }
 
-.plans {
-  gap: 2rem;
-}
+  .section__title {
+    font-size: 48px;
+  }
 
-.plan {
-  margin-right: 0;
-}
+  .section__para {
+    font-size: 16px;
+  }
+
+  .features {
+    max-width: 768px;
+  }
+  .feature {
+    width: calc(50%);
+    padding-right: 0;
+    display: flex;
+    justify-content: center;
+  }
+  .feature__row {
+    padding: 32px 8px;
+    margin: 0px 16px;
+  }
+
+  #quality .section__title,
+  #steps .section__title,
+  #values .section__title,
+  #testimonials .section__title {
+    font-size: 36px;
+  }
+
+  .values__list {
+    max-width: 20rem;
+    flex-direction: column;
+  }
+
+  .plans {
+    gap: 2rem;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .plan {
+    margin-right: 0;
+  }
+
+  .start__row {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .start__title {
+    text-align: center;
+    width: 100%;
+    max-width: 512px;
+  }
+  .start__buttons {
+    width: auto;
+    margin-top: 24px;
+  }
+
   footer {
     padding: 80px 32px;
   }
@@ -1464,7 +1537,6 @@ TABLET LARGE↓
 TABLET SMALL↓
 
 */
-
 
 @media (max-width: 768px) {
   #quality .row,
@@ -1479,26 +1551,21 @@ TABLET SMALL↓
   #pricing .row {
     margin-top: 40px;
   }
-.feature {
+  .feature {
     width: 50%;
-}
-.step__title {
+  }
+  .step__title {
     padding-top: 20px;
-}
-.section__tag {
+  }
+  .section__tag {
     padding-top: 20px;
-}
-.plans {
+  }
+  .plans {
     flex-direction: column;
     align-items: center;
     gap: 0;
+  }
 }
-
-
-}
-
-
-
 
 /* 
 
