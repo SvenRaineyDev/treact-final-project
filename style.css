@@ -1406,6 +1406,14 @@ MOBILE RESPONSIVENESS ↓
   }
 }
 
+/* 
+
+TABLET LARGE↓
+
+*/
+
+
+
 @media (max-width: 1024px) {
   .btn__menu {
     display: block;
@@ -1418,10 +1426,45 @@ MOBILE RESPONSIVENESS ↓
     flex-direction: column;
     align-items: center;
   }
+
+.header__description {
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.section__title {
+    font-size: 42px;
+}
+.section__para {
+    font-size: 16px;
+}
+.header__email {
+  margin-inline: auto;
+}
+.header__customers {
+    padding-right: 0;
+    padding-bottom: 40px;
+}
+
+.plans {
+  gap: 2rem;
+}
+
+.plan {
+  margin-right: 0;
+}
   footer {
     padding: 80px 32px;
   }
 }
+
+/* 
+
+TABLET SMALL↓
+
+*/
+
 
 @media (max-width: 768px) {
   #quality .row,
@@ -1436,8 +1479,32 @@ MOBILE RESPONSIVENESS ↓
   #pricing .row {
     margin-top: 40px;
   }
+.feature {
+    width: 50%;
+}
+.step__title {
+    padding-top: 20px;
+}
+.section__tag {
+    padding-top: 20px;
+}
+.plans {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
 }
 
+
+}
+
+
+
+
+/* 
+
+PHONES ↓
+
+*/
 @media (max-width: 640px) {
   .container {
     padding: 80px 0;
